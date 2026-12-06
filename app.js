@@ -9,7 +9,7 @@ const DEFAULT_STATE = {
     { id: 1, name: "Mathematics", progress: 85, color: "#7c3aed" },
     { id: 2, name: "Computer Science", progress: 45, color: "#2563eb" },
     { id: 3, name: "Physics", progress: 30, color: "#ec4899" },
-    { id: 4, name: "Vb", progress: 0, color: "#f59e0b" },
+
   ],
   sessions: [
     {
